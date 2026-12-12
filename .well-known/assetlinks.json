@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kwfroes.twa",
+        "sha256_cert_fingerprints": ["CC:52:F2:27:2B:21:9E:49:E7:5F:1E:5F:86:31:9D:02:57:F4:BB:33:1D:6A:AB:37:B5:22:BB:83:6F:6F:46:C9"]
+      }
+    }]
 
